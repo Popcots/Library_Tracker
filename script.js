@@ -53,7 +53,7 @@ function updateHTML() {
     item.textContent = `${book.title} by ${book.author}`;
     list.append(item);
     }
-status_summary.textContent = `You have ${inProgress_count.length} books in progress, ${finished_count.length} books finished_count, ${notStarted_count.length} and books not started totaling ${books.length} books`;
+status_summary.textContent = `You have ${inProgress_count.length} books in progress, ${finished_count.length} books finished, ${notStarted_count.length} and books not started totaling ${books.length} books`;
   
 genre_summary.textContent = `You have ${fiction_count.length} Fiction books, ${christianity_count.length} Christianity books, ${pd_count.length} Personal Development books, ${engineering_count.length} Engineering books, ${military_count.length} Military books, and ${firearms_count.length} Firearms and Self-Defense books in your library`;
 }
@@ -103,4 +103,11 @@ const notStarted_count = books.filter(notStarted);
 console.log(inProgress_count.length);
 console.log(finished_count.length);
 console.log(notStarted_count.length);
-updateHTML();
+
+updateHTML(); 
+
+//The capstone rubric
+//1. It runs. Someone who follows the run steps in your README gets your output, with no error.
+//2. It solves the stated problem. Your README states the problem in one or two sentences, the output answers it, and any record a reader checks by hand is handled the way the problem says.
+//3. Someone else can read it. Every name says what it holds or does, the indentation is even, there is no commented-out code, and the history has at least five commits whose messages say what changed.
+//4. You can explain every decision in it, including any code the coach helped with. In the code review session, you answer each question without the coach, by pointing at your own code. Your AI-use note lists every coach contact: what you asked, what you kept, changed or rejected, and why.
