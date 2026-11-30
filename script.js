@@ -116,10 +116,4 @@ const notStarted_count = books.filter(notStarted);
 //List one book unstarted books from every genre
 const genreList = [`Fiction - ${fiction_count[1].title} by ${fiction_count[0].author}`, `Christianity - ${christianity_count[0].title} by ${christianity_count[0].author}`, `Personal Development - ${pd_count[0].title} by ${pd_count[0].author}`, `Engineering - ${engineering_count[0].title} by ${engineering_count[0].author}`, `Military - ${military_count[0].title} by ${military_count[0].author}`, `Firearms - ${firearms_count[1].title} by ${firearms_count[0].author}`];
 
-updateHTML(); 
-
-//The capstone rubric
-//1. It runs. Someone who follows the run steps in your README gets your output, with no error.
-//2. It solves the stated problem. Your README states the problem in one or two sentences, the output answers it, and any record a reader checks by hand is handled the way the problem says.
-//3. Someone else can read it. Every name says what it holds or does, the indentation is even, there is no commented-out code, and the history has at least five commits whose messages say what changed.
-//4. You can explain every decision in it, including any code the coach helped with. In the code review session, you answer each question without the coach, by pointing at your own code. Your AI-use note lists every coach contact: what you asked, what you kept, changed or rejected, and why.
+updateHTML();
