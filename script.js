@@ -113,10 +113,6 @@ const inProgress_count = books.filter(inProgress);
 const finished_count = books.filter(finished);
 const notStarted_count = books.filter(notStarted);
 
-console.log(inProgress_count.length);
-console.log(finished_count.length);
-console.log(notStarted_count.length);
-
 //List one book unstarted books from every genre
 const genreList = [`Fiction - ${fiction_count[1].title} by ${fiction_count[0].author}`, `Christianity - ${christianity_count[0].title} by ${christianity_count[0].author}`, `Personal Development - ${pd_count[0].title} by ${pd_count[0].author}`, `Engineering - ${engineering_count[0].title} by ${engineering_count[0].author}`, `Military - ${military_count[0].title} by ${military_count[0].author}`, `Firearms - ${firearms_count[1].title} by ${firearms_count[0].author}`];
 
