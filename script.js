@@ -47,15 +47,28 @@ const books = [
 ];
 
 function updateHTML() {
-  
+  //In Progress List Update Code  
     for (const book of inProgress_count) {
     const item = document.createElement("li");
     item.textContent = `${book.title} by ${book.author}`;
-    list.append(item);
+    inProgressList.append(item);
     }
-status_summary.textContent = `You have ${inProgress_count.length} books in progress, ${finished_count.length} books finished, ${notStarted_count.length} and books not started totaling ${books.length} books`;
   
+//Status Summary Update Code    
+status_summary.textContent = `You have ${inProgress_count.length} books in progress, ${finished_count.length} books finished, ${notStarted_count.length} and books not started totaling ${books.length} books`;
+
+//Genre Summary Update Code    
 genre_summary.textContent = `You have ${fiction_count.length} Fiction books, ${christianity_count.length} Christianity books, ${pd_count.length} Personal Development books, ${engineering_count.length} Engineering books, ${military_count.length} Military books, and ${firearms_count.length} Firearms and Self-Defense books in your library`;
+
+  //Unstarted List Update Code  
+    let count = 0; 
+    for (const book of genreList) { 
+    const list = document.createElement("li");
+    list.textContent = `${genreList[count]}`;
+    GenreList.append(list);
+    count = count + 1; 
+    }
+  
 }
 
 //Genre sortation and counting section
@@ -103,6 +116,9 @@ const notStarted_count = books.filter(notStarted);
 console.log(inProgress_count.length);
 console.log(finished_count.length);
 console.log(notStarted_count.length);
+
+//List one book unstarted books from every genre
+const genreList = [`Fiction - ${fiction_count[1].title} by ${fiction_count[0].author}`, `Christianity - ${christianity_count[0].title} by ${christianity_count[0].author}`, `Personal Development - ${pd_count[0].title} by ${pd_count[0].author}`, `Engineering - ${engineering_count[0].title} by ${engineering_count[0].author}`, `Military - ${military_count[0].title} by ${military_count[0].author}`, `Firearms - ${firearms_count[1].title} by ${firearms_count[0].author}`];
 
 updateHTML(); 
 
