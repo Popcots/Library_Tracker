@@ -10,8 +10,8 @@ I have a lot of books on my bookshelf, and it is very hard to keep a good list o
 
 You need nothing installed.
 
-1. Open the [live page]([your live address, which you add after turning on GitHub Pages]).
-2. [What the visitor sees, or what to type or click, and what happens.]
+1. Open the [live page](https://popcots.github.io/Library_Tracker/).
+2. The library tracker displays on the page, with the script already running and displaying the results.
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
 
