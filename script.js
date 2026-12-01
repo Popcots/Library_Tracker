@@ -2,9 +2,9 @@
 const books = [
   { title: "Fabius Bile: Primogenitor", genre: "Fiction and Gaming", author: "Josh Reynolds", status: "In Progress" },
   { title: "The Siege of Castellax", genre: "Fiction and Gaming", author: "C. L. Werner", status: "Not Started" },
-  { title: "Imperator: Wrath of the Omnissiah", genre: "Fiction and Gaming", author: "Gav Thorpe", status: "finished_count" },
+  { title: "Imperator: Wrath of the Omnissiah", genre: "Fiction and Gaming", author: "Gav Thorpe", status: "Finished" },
   { title: "Helsreach", genre: "Fiction and Gaming", author: "Aaron Dembski-Bowden", status: "Not Started" },
-  { title: "Mistborn: The Final Empire", genre: "Fiction and Gaming", author: "Brandon Sanderson", status: "finished_count" },
+  { title: "Mistborn: The Final Empire", genre: "Fiction and Gaming", author: "Brandon Sanderson", status: "Finished" },
   { title: "The Well of Ascension", genre: "Fiction and Gaming", author: "Brandon Sanderson", status: "In Progress" },
   { title: "The Hero of Ages", genre: "Fiction and Gaming", author: "Brandon Sanderson", status: "Not Started" },
   { title: "Dungeons & Dragons: Player's Handbook", genre: "Fiction and Gaming", author: "Wizards of the Coast", status: "Not Started" },
@@ -14,9 +14,9 @@ const books = [
   { title: "The Measure of a Man", genre: "Christianity", author: "Gene A. Getz", status: "Not Started" },
   { title: "Get Your Life Back", genre: "Christianity", author: "John Eldredge", status: "Not Started" },
   { title: "On Guard", genre: "Christianity", author: "William Lane Craig", status: "Not Started" },
-  { title: "Every Man a Warrior: Walking with God", genre: "Christianity", author: "Lonnie Berger", status: "finished_count" },
+  { title: "Every Man a Warrior: Walking with God", genre: "Christianity", author: "Lonnie Berger", status: "Finished" },
   { title: "Every Man a Warrior: Marriage and Raising Children", genre: "Christianity", author: "Lonnie Berger", status: "finished_count" },
-  { title: "Every Man a Warrior: Money, Sex, Work, Hard Times, Making Your Life Count", genre: "Christianity", author: "Lonnie Berger", status: "finished_count" },
+  { title: "Every Man a Warrior: Money, Sex, Work, Hard Times, Making Your Life Count", genre: "Christianity", author: "Lonnie Berger", status: "Finished" },
   { title: "The Power of Now", genre: "Personal Development", author: "Eckhart Tolle", status: "Not Started" },
   { title: "Wherever You Go, There You Are", genre: "Personal Development", author: "Jon Kabat-Zinn", status: "Not Started" },
   { title: "Mindfulness in Plain English", genre: "Personal Development", author: "Bhante Henepola Gunaratana", status: "Not Started" },
@@ -27,7 +27,7 @@ const books = [
   { title: "Build a Drone", genre: "Engineering", author: "Barry Davies", status: "Not Started" },
   { title: "Quality Planning and Analysis", genre: "Engineering", author: "J. M. Juran and Frank M. Gryna", status: "In Progress" },
   { title: "World Class Manufacturing", genre: "Engineering", author: "Richard J. Schonberger", status: "In Progress" },
-  { title: "The Art of War", genre: "Military", author: "Sun Tzu", status: "finished_count" },
+  { title: "The Art of War", genre: "Military", author: "Sun Tzu", status: "Finished" },
   { title: "Great Battles of World War II", genre: "Military", author: "John Macdonald", status: "Not Started" },
   { title: "Battles Map by Map", genre: "Military", author: "DK", status: "Not Started" },
   { title: "World War II Map by Map", genre: "Military", author: "DK", status: "Not Started" },
@@ -114,6 +114,6 @@ const finished_count = books.filter(finished);
 const notStarted_count = books.filter(notStarted);
 
 //List one book unstarted books from every genre
-const genreList = [`Fiction - ${fiction_count[1].title} by ${fiction_count[0].author}`, `Christianity - ${christianity_count[0].title} by ${christianity_count[0].author}`, `Personal Development - ${pd_count[0].title} by ${pd_count[0].author}`, `Engineering - ${engineering_count[0].title} by ${engineering_count[0].author}`, `Military - ${military_count[0].title} by ${military_count[0].author}`, `Firearms - ${firearms_count[1].title} by ${firearms_count[0].author}`];
+const genreList = [`Fiction - ${fiction_count[1].title} by ${fiction_count[0].author}`, `Christianity - ${christianity_count[0].title} by ${christianity_count[0].author}`, `Personal Development - ${pd_count[0].title} by ${pd_count[0].author}`, `Engineering - ${engineering_count[0].title} by ${engineering_count[0].author}`, `Military - ${military_count[1].title} by ${military_count[1].author}`, `Firearms - ${firearms_count[1].title} by ${firearms_count[0].author}`];
 
 updateHTML();
