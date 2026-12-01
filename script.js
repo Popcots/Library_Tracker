@@ -15,7 +15,7 @@ const books = [
   { title: "Get Your Life Back", genre: "Christianity", author: "John Eldredge", status: "Not Started" },
   { title: "On Guard", genre: "Christianity", author: "William Lane Craig", status: "Not Started" },
   { title: "Every Man a Warrior: Walking with God", genre: "Christianity", author: "Lonnie Berger", status: "Finished" },
-  { title: "Every Man a Warrior: Marriage and Raising Children", genre: "Christianity", author: "Lonnie Berger", status: "finished_count" },
+  { title: "Every Man a Warrior: Marriage and Raising Children", genre: "Christianity", author: "Lonnie Berger", status: "Finished" },
   { title: "Every Man a Warrior: Money, Sex, Work, Hard Times, Making Your Life Count", genre: "Christianity", author: "Lonnie Berger", status: "Finished" },
   { title: "The Power of Now", genre: "Personal Development", author: "Eckhart Tolle", status: "Not Started" },
   { title: "Wherever You Go, There You Are", genre: "Personal Development", author: "Jon Kabat-Zinn", status: "Not Started" },
@@ -103,7 +103,7 @@ function inProgress(book) {
   return book.status === "In Progress";
 }
 function finished(book) {
-  return book.status === "finished_count";
+  return book.status === "Finished";
 }
 function notStarted(book) {
   return book.status === "Not Started";
