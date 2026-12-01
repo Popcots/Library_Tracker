@@ -29,7 +29,7 @@ Quality Planning and Analysis by J. M. Juran and Frank M. Gryna
 World Class Manufacturing by Richard J. Schonberger
 Long Range Shooting: A Beginner's Guide to Precision Rifle Shooting by Ryan M. Cleckner
 Shoot: Your Guide to Shooting and Competition by Julie Golob
-You have 9 books in progress, 6 books finished, 29 and books not started totaling 44 books
+You have 9 books in progress, 1 books finished, 29 and books not started totaling 44 books
 
 You have 9 Fiction books, 8 Christianity books, 6 Personal Development books, 4 Engineering books, 8 Military books, and 9 Firearms and Self-Defense books in your library
 
@@ -38,7 +38,7 @@ Fiction - The Siege of Castellax by Josh Reynolds
 Christianity - All of Grace by Charles H. Spurgeon
 Personal Development - The Power of Now by Eckhart Tolle
 Engineering - PLCs for Beginners by M. T. White
-Military - The Art of War by Sun Tzu
+Military - Great Battles of World War II by John Macdonald
 Firearms - How to Shoot Like a Navy SEAL by Ryan M. Cleckner
 ```
 
